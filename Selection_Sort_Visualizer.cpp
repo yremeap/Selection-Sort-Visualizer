@@ -1,7 +1,3 @@
-// Erinn Aemery A. Pineda
-// 8 - Adelfa
-// Computer Science 2 Exercise 7
-
 #include <iostream>
 using namespace std;
 
